@@ -35,19 +35,26 @@ PRComms.jl is a management framework for communications professionals. It provid
 ----
 using PRComms
 
-# Define a message pillar
-pillar = create_message_pillar("Sustainability", ["Carbon neutral by 2030", "Verified supply chain"])
+# Define a message pillar: id, theme, key points
+pillar = create_pillar(:sustainability, "Sustainability",
+                       ["Carbon neutral by 2030", "Verified supply chain"])
 
-# Generate a variant for social media
-variant = generate_audience_variant(pillar, audience=:retail, channel=:twitter)
+# Generate a variant for an audience and channel
+variant = generate_variant(pillar, :customers, :twitter)
+println(variant.body)
 
-# Draft a press release
-release = draft_press_release(campaign_id, "Key facts about the launch...")
+# Draft a press release (the body must be 50 to 5000 characters)
+release = draft_release(:launch, "Product X launches",
+    "Product X launches today with a verified supply chain and a plan to be carbon neutral by 2030.")
+review_release(release)
+publish_release(release)
 
-# Activate crisis workflow
-if incident_detected
-    activate_crisis_mode(:data_breach)
-end
+# Activate a crisis workflow: id, incident type, severity, statements, escalation tree
+playbook = CrisisPlaybook(:breach, :data_breach, 4,
+                          ["We are investigating and will share updates."],
+                          ["Chief Comms", "Legal"])
+activate_crisis_mode(playbook)
+issue_holding_statement(playbook, 1)
 ----
 
 == Suggested Tech Stack
