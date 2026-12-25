@@ -1,7 +1,7 @@
 name = "PRComms"
 uuid = "2dde2a48-bffb-456d-9be4-0a16c25066d3"
 authors = ["Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>"]
-version = "0.1.0"
+version = "0.1.1"
 license = "MPL-2.0"
 
 [deps]
