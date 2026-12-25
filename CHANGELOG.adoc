@@ -7,3 +7,10 @@ Changelog], and this project adheres to
 https://semver.org/spec/v2.0.0.html[Semantic Versioning].
 
 === [Unreleased]
+
+=== [0.1.1]
+
+==== Fixed
+
+* Added compat bounds for the standard libraries.
+* The README quick start called functions that do not exist; it now runs.
