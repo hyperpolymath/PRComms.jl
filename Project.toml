@@ -1,5 +1,6 @@
 name = "PRComms"
-uuid = "2dde2a48-bffb-456d-9be4-0a16c25066d3"
+# UUIDv8 (ADR-008 profile C): domain julia-package-identity, name github.com/hyperpolymath/PRComms.jl
+uuid = "8040f7bf-c3f3-850c-90d5-1a4ef1162cb8"
 authors = ["Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>"]
 version = "0.1.1"
 license = "MPL-2.0"
